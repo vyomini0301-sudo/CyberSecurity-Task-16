@@ -1,0 +1,25 @@
+# Cyber Security Internship – Task 16
+## Incident Response & Security Breach Simulation
+
+### Objective
+To simulate a security incident and understand detection, analysis, containment, and recovery processes.
+
+### Tools Used
+- Kali Linux
+- System authentication logs
+
+### Steps Performed
+1. Simulated repeated failed login attempts
+2. Checked authentication logs
+3. Identified suspicious activity
+4. Applied basic containment measures
+5. Verified system security
+6. Documented incident timeline
+
+### Files Included
+- Incident_Response_Report.pdf
+- Timeline_Document.pdf
+- Screenshots folder
+
+### Outcome
+Learned practical incident response workflow and importance of monitoring system logs.
